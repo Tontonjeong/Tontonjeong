@@ -1,0 +1,135 @@
+schema_version: 1
+last_reviewed: 2026-07-29
+
+domains:
+  - id: fpga_rtl_dv
+    name: FPGA · RTL · Digital Verification
+  - id: radar_biomedical_signal
+    name: Radar · Biomedical Signal Processing
+  - id: biomedical_ai_embedded
+    name: Biomedical AI · Embedded Sensing
+  - id: embedded_edge_vision
+    name: Embedded Systems · Edge Vision
+  - id: defense_systems
+    name: Defense Systems Engineering
+
+projects:
+  - id: fpga-delay-logic
+    name: FPGA Programmable Delay Logic
+    domain: fpga_rtl_dv
+    portfolio_status: Representative Project
+    profile_visible: true
+    repository: https://github.com/Tontonjeong/fpga-delay-logic-design-verification
+    github_pages_ko: https://tontonjeong.github.io/fpga-delay-logic-design-verification/
+    github_pages_en: https://tontonjeong.github.io/fpga-delay-logic-design-verification/en/
+    notion_page: https://app.notion.com/p/3ab518ac7a59813bb1aee84b34002b7e
+    publication: null
+    evidence: [source-code, simulation-log, vcd, waveform, json-summary, reproducibility-script]
+    validation_status: [Executed PASS, Synthesis BLOCKED, Numerical PPA BLOCKED]
+    limitations: Quartus fit, timing, power, Fmax, and board measurement are unavailable.
+    last_reviewed: 2026-07-29
+
+  - id: fmcw-radar-cardiac
+    name: FMCW Radar Cardiac Timing
+    domain: radar_biomedical_signal
+    portfolio_status: Representative Project
+    profile_visible: true
+    repository: https://github.com/Tontonjeong/fmcw-radar-aoac-cardiac-analysis
+    github_pages_ko: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/
+    github_pages_en: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/en/
+    notion_page: https://app.notion.com/p/3ab518ac7a5981528979fa5acf99aaa1
+    publication: Analysis of Aortic Valve Opening and Closure Using Cardiac Signals Acquired by Non-Contact FMCW Radar
+    evidence: [source-code, firmware, hardware-photos, photo-manifest, documentation]
+    validation_status: [Implemented, Documented, Hardware setup photographed, Numerical performance Not reported]
+    limitations: Morphology-based candidate timing; no direct valve imaging or independent clinical ground truth.
+    last_reviewed: 2026-07-29
+
+  - id: ppg-hrv-cognitive
+    name: PPG–HRV Cognitive Load
+    domain: biomedical_ai_embedded
+    portfolio_status: Representative Project
+    profile_visible: true
+    repository: https://github.com/Tontonjeong/PPG-HRV-Cognitive-Load-CNN
+    github_pages_ko: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/
+    github_pages_en: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/en/
+    notion_page: https://app.notion.com/p/3ab518ac7a5981f78fe5f1d0730f5631
+    publication: CNN 기반 HRV 분석을 통한 인지 과제 수행 능력 예측에 관한 연구
+    evidence: [paper-pdf, source-code, hardware-photos, experiment-figures, fold-csv]
+    validation_status: [Documented research paper, Existing code-result archive]
+    limitations: Paper and code-archive metrics use different conditions; no external-subject or clinical validation.
+    last_reviewed: 2026-07-29
+
+  - id: drowsiness-monitor
+    name: Real-Time Drowsiness Monitor
+    domain: embedded_edge_vision
+    portfolio_status: Representative Project
+    profile_visible: true
+    repository: https://github.com/Tontonjeong/Sleep-monitoring-and-prevention-device
+    github_pages_ko: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/
+    github_pages_en: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/en/
+    notion_page: https://app.notion.com/p/3ab518ac7a5981579714fd0ab395ac09
+    publication: null
+    evidence: [source-code, architecture-docs, prototype-photos]
+    validation_status: [Implemented, Hardware prototype photographed, Quantitative performance Not reported]
+    limitations: Latency, sensitivity, specificity, false-alarm rate, and certification are not reported.
+    last_reviewed: 2026-07-29
+
+  - id: electrical-coursework
+    name: Electrical Engineering Coursework Portfolio
+    domain: fpga_rtl_dv
+    portfolio_status: Supporting Project
+    profile_visible: false
+    repository: https://github.com/Tontonjeong/electrical-engineering-coursework-portfolio
+    github_pages_ko: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/
+    github_pages_en: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/en/
+    notion_page: https://app.notion.com/p/3ab518ac7a5981a095f3c2cca6aaa35d
+    publication: null
+    evidence: [vhdl-source, ghdl-regression, calculation-scripts, historical-result-archive, portfolio-redraws]
+    validation_status: [GHDL 7 of 7 PASS, Four calculation modules PASS, Pages deployed]
+    limitations: Mixed-domain coursework; team contribution requires confirmation outside recovered individual source.
+    last_reviewed: 2026-07-29
+
+  - id: counter-uas-case
+    name: Distributed Multi-Layer Counter-UAS Case Study
+    domain: defense_systems
+    portfolio_status: Coursework / Case Study
+    profile_visible: false
+    repository: null
+    github_pages_ko: null
+    github_pages_en: null
+    notion_page: https://app.notion.com/p/3ab518ac7a5981438c2ec39886eda65d
+    publication: null
+    evidence: [source-derived-report, requirement-matrix, portfolio-redraw]
+    validation_status: [Documented, Educational scenario]
+    limitations: Not official system specifications or an operational procedure.
+    last_reviewed: 2026-07-29
+
+  - id: ew-jammer-case
+    name: Electronic Warfare Jammer Specification Case Study
+    domain: defense_systems
+    portfolio_status: Coursework / Case Study
+    profile_visible: false
+    repository: null
+    github_pages_ko: null
+    github_pages_en: null
+    notion_page: https://app.notion.com/p/3ab518ac7a5981159c90e6e3c14c7ce2
+    publication: null
+    evidence: [source-derived-report, independent-recalculation, portfolio-redraw]
+    validation_status: [Documented, Independently recalculated, Educational scenario]
+    limitations: Fictional academic inputs; no real platform or operational performance claim.
+    last_reviewed: 2026-07-29
+
+  - id: kf21-reliability-case
+    name: KF-21 Reliability and Maintainability Case Study
+    domain: defense_systems
+    portfolio_status: Coursework / Case Study
+    profile_visible: false
+    repository: null
+    github_pages_ko: null
+    github_pages_en: null
+    notion_page: https://app.notion.com/p/3ab518ac7a5981a9a115e93e6be2b527
+    publication: null
+    evidence: [source-derived-report, data-cleaning, independent-recalculation, sensitivity-analysis]
+    validation_status: [Documented, Independently recalculated, Classroom dataset]
+    limitations: Not official KF-21 reliability or maintainability performance.
+    last_reviewed: 2026-07-29
