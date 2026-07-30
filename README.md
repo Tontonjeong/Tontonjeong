@@ -4,7 +4,7 @@ Hardware and Embedded Systems Engineer focused on FPGA RTL/DV, sensor signal pro
 
 문제 정의부터 회로·펌웨어·RTL·신호처리·검증까지 연결하고, **Source Available / Executed / Measured / BLOCKED** 상태를 구분해 공개합니다.
 
-[Engineering Portfolio](https://app.notion.com/p/3ab518ac7a598121b666e4c7cce8324c) · [FPGA Pages](https://tontonjeong.github.io/fpga-delay-logic-design-verification/) · [Radar Pages](https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/) · [Biomedical AI Pages](https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/) · [Embedded Pages](https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/)
+[Root Engineering Portfolio](https://tontonjeong.github.io/) · [Detailed Notion Portfolio](https://app.notion.com/p/3ab518ac7a598121b666e4c7cce8324c) · [FPGA Pages](https://tontonjeong.github.io/fpga-delay-logic-design-verification/) · [Radar Pages](https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/) · [Biomedical AI Pages](https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/) · [Embedded Pages](https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/)
 
 ## Recruiter Snapshot
 
