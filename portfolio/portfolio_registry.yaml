@@ -1,5 +1,5 @@
 schema_version: 1
-last_reviewed: 2026-07-29
+last_reviewed: 2026-07-31
 
 domains:
   - id: fpga_rtl_dv
@@ -22,7 +22,7 @@ projects:
     repository: https://github.com/Tontonjeong/fpga-delay-logic-design-verification
     github_pages_ko: https://tontonjeong.github.io/fpga-delay-logic-design-verification/
     github_pages_en: https://tontonjeong.github.io/fpga-delay-logic-design-verification/en/
-    notion_page: https://app.notion.com/p/3ab518ac7a59813bb1aee84b34002b7e
+    notion_page: null
     publication: null
     evidence: [source-code, simulation-log, vcd, waveform, json-summary, reproducibility-script]
     validation_status: [Executed PASS, Synthesis BLOCKED, Numerical PPA BLOCKED]
@@ -37,7 +37,7 @@ projects:
     repository: https://github.com/Tontonjeong/fmcw-radar-aoac-cardiac-analysis
     github_pages_ko: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/
     github_pages_en: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/en/
-    notion_page: https://app.notion.com/p/3ab518ac7a5981528979fa5acf99aaa1
+    notion_page: null
     publication: Analysis of Aortic Valve Opening and Closure Using Cardiac Signals Acquired by Non-Contact FMCW Radar
     evidence: [source-code, firmware, hardware-photos, photo-manifest, documentation]
     validation_status: [Implemented, Documented, Hardware setup photographed, Numerical performance Not reported]
@@ -52,7 +52,7 @@ projects:
     repository: https://github.com/Tontonjeong/PPG-HRV-Cognitive-Load-CNN
     github_pages_ko: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/
     github_pages_en: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/en/
-    notion_page: https://app.notion.com/p/3ab518ac7a5981f78fe5f1d0730f5631
+    notion_page: null
     publication: CNN 기반 HRV 분석을 통한 인지 과제 수행 능력 예측에 관한 연구
     evidence: [paper-pdf, source-code, hardware-photos, experiment-figures, fold-csv]
     validation_status: [Documented research paper, Existing code-result archive]
@@ -67,7 +67,7 @@ projects:
     repository: https://github.com/Tontonjeong/Sleep-monitoring-and-prevention-device
     github_pages_ko: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/
     github_pages_en: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/en/
-    notion_page: https://app.notion.com/p/3ab518ac7a5981579714fd0ab395ac09
+    notion_page: null
     publication: null
     evidence: [source-code, architecture-docs, prototype-photos]
     validation_status: [Implemented, Hardware prototype photographed, Quantitative performance Not reported]
@@ -82,7 +82,7 @@ projects:
     repository: https://github.com/Tontonjeong/electrical-engineering-coursework-portfolio
     github_pages_ko: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/
     github_pages_en: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/en/
-    notion_page: https://app.notion.com/p/3ab518ac7a5981a095f3c2cca6aaa35d
+    notion_page: null
     publication: null
     evidence: [vhdl-source, ghdl-regression, calculation-scripts, historical-result-archive, portfolio-redraws]
     validation_status: [GHDL 7 of 7 PASS, Four calculation modules PASS, Pages deployed]
@@ -97,7 +97,7 @@ projects:
     repository: null
     github_pages_ko: null
     github_pages_en: null
-    notion_page: https://app.notion.com/p/3ab518ac7a5981438c2ec39886eda65d
+    notion_page: null
     publication: null
     evidence: [source-derived-report, requirement-matrix, portfolio-redraw]
     validation_status: [Documented, Educational scenario]
@@ -112,7 +112,7 @@ projects:
     repository: null
     github_pages_ko: null
     github_pages_en: null
-    notion_page: https://app.notion.com/p/3ab518ac7a5981159c90e6e3c14c7ce2
+    notion_page: null
     publication: null
     evidence: [source-derived-report, independent-recalculation, portfolio-redraw]
     validation_status: [Documented, Independently recalculated, Educational scenario]
@@ -127,7 +127,7 @@ projects:
     repository: null
     github_pages_ko: null
     github_pages_en: null
-    notion_page: https://app.notion.com/p/3ab518ac7a5981a9a115e93e6be2b527
+    notion_page: null
     publication: null
     evidence: [source-derived-report, data-cleaning, independent-recalculation, sensitivity-analysis]
     validation_status: [Documented, Independently recalculated, Classroom dataset]
