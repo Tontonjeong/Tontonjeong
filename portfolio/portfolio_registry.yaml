@@ -19,9 +19,9 @@ projects:
     domain: fpga_rtl_dv
     portfolio_status: Representative Project
     profile_visible: true
-    repository: https://github.com/Tontonjeong/fpga-delay-logic-design-verification
-    github_pages_ko: https://tontonjeong.github.io/fpga-delay-logic-design-verification/
-    github_pages_en: https://tontonjeong.github.io/fpga-delay-logic-design-verification/en/
+    repository: https://github.com/Dororok9061/fpga-delay-logic-design-verification
+    github_pages_ko: https://dororok9061.github.io/fpga-delay-logic-design-verification/
+    github_pages_en: https://dororok9061.github.io/fpga-delay-logic-design-verification/en/
     notion_page: null
     publication: null
     evidence: [source-code, simulation-log, vcd, waveform, json-summary, reproducibility-script]
@@ -34,9 +34,9 @@ projects:
     domain: radar_biomedical_signal
     portfolio_status: Representative Project
     profile_visible: true
-    repository: https://github.com/Tontonjeong/fmcw-radar-aoac-cardiac-analysis
-    github_pages_ko: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/
-    github_pages_en: https://tontonjeong.github.io/fmcw-radar-aoac-cardiac-analysis/en/
+    repository: https://github.com/Dororok9061/fmcw-radar-aoac-cardiac-analysis
+    github_pages_ko: https://dororok9061.github.io/fmcw-radar-aoac-cardiac-analysis/
+    github_pages_en: https://dororok9061.github.io/fmcw-radar-aoac-cardiac-analysis/en/
     notion_page: null
     publication: Analysis of Aortic Valve Opening and Closure Using Cardiac Signals Acquired by Non-Contact FMCW Radar
     evidence: [source-code, firmware, hardware-photos, photo-manifest, documentation]
@@ -49,9 +49,9 @@ projects:
     domain: biomedical_ai_embedded
     portfolio_status: Representative Project
     profile_visible: true
-    repository: https://github.com/Tontonjeong/PPG-HRV-Cognitive-Load-CNN
-    github_pages_ko: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/
-    github_pages_en: https://tontonjeong.github.io/PPG-HRV-Cognitive-Load-CNN/en/
+    repository: https://github.com/Dororok9061/PPG-HRV-Cognitive-Load-CNN
+    github_pages_ko: https://dororok9061.github.io/PPG-HRV-Cognitive-Load-CNN/
+    github_pages_en: https://dororok9061.github.io/PPG-HRV-Cognitive-Load-CNN/en/
     notion_page: null
     publication: CNN 기반 HRV 분석을 통한 인지 과제 수행 능력 예측에 관한 연구
     evidence: [paper-pdf, source-code, hardware-photos, experiment-figures, fold-csv]
@@ -64,9 +64,9 @@ projects:
     domain: embedded_edge_vision
     portfolio_status: Representative Project
     profile_visible: true
-    repository: https://github.com/Tontonjeong/Sleep-monitoring-and-prevention-device
-    github_pages_ko: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/
-    github_pages_en: https://tontonjeong.github.io/Sleep-monitoring-and-prevention-device/en/
+    repository: https://github.com/Dororok9061/Sleep-monitoring-and-prevention-device
+    github_pages_ko: https://dororok9061.github.io/Sleep-monitoring-and-prevention-device/
+    github_pages_en: https://dororok9061.github.io/Sleep-monitoring-and-prevention-device/en/
     notion_page: null
     publication: null
     evidence: [source-code, architecture-docs, prototype-photos]
@@ -79,9 +79,9 @@ projects:
     domain: fpga_rtl_dv
     portfolio_status: Supporting Project
     profile_visible: false
-    repository: https://github.com/Tontonjeong/electrical-engineering-coursework-portfolio
-    github_pages_ko: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/
-    github_pages_en: https://tontonjeong.github.io/electrical-engineering-coursework-portfolio/en/
+    repository: https://github.com/Dororok9061/electrical-engineering-coursework-portfolio
+    github_pages_ko: https://dororok9061.github.io/electrical-engineering-coursework-portfolio/
+    github_pages_en: https://dororok9061.github.io/electrical-engineering-coursework-portfolio/en/
     notion_page: null
     publication: null
     evidence: [vhdl-source, ghdl-regression, calculation-scripts, historical-result-archive, portfolio-redraws]
