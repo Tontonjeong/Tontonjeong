@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="https://dororok9061.github.io/blog/start-here/">
+    <img src="assets/research-portfolio-material-banner.svg" width="100%" alt="Hyeongrok Ryu Engineering Research Portfolio banner">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dororok9061.github.io/blog/start-here/"><img src="https://img.shields.io/badge/🚀_START_HERE-Research_Hub-102B4C?style=for-the-badge" alt="Research Hub"></a>
+  <a href="https://dororok9061.github.io/projects/"><img src="https://img.shields.io/badge/📡_PROJECTS-Case_Studies-174E6D?style=for-the-badge" alt="Projects"></a>
+  <a href="https://dororok9061.github.io/publications/"><img src="https://img.shields.io/badge/📄_PAPERS-Publications-2E86AB?style=for-the-badge" alt="Publications"></a>
+  <a href="https://fierce-rodent-308.notion.site/Engineering-Portfolio-FPGA-Radar-Embedded-Systems-Biomedical-AI-3ab518ac7a598121b666e4c7cce8324c"><img src="https://img.shields.io/badge/📚_NOTION-Portfolio-111111?style=for-the-badge" alt="Public Notion"></a>
+</p>
+
 # Hyeongrok Ryu | 류형록
 
 **Radar · Vision AI · Sensor Fusion · Embedded Signal Processing**을 주력으로,
@@ -12,6 +25,7 @@
 - Open to entry-level R&D opportunities for 2027
 
 [Portfolio](https://dororok9061.github.io/) ·
+[Research Hub](https://dororok9061.github.io/blog/start-here/) ·
 [Projects](https://dororok9061.github.io/projects/) ·
 [Publications](https://dororok9061.github.io/publications/) ·
 [Engineering Blog](https://dororok9061.github.io/blog/) ·
