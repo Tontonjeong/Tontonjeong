@@ -21,7 +21,8 @@
 - Expected graduation: **February 25, 2027**
 - Available from **January 2027**
 - **CES 2027:** planned ViScan booth operation and live product demonstration
-- **CES Innovation Awards:** ViScan submission in preparation; technical details will be published when disclosure is available
+- **CES Innovation Awards:** ViScan CES 2027 application submitted
+- **Korean patent application:** **10-2026-0154726**, filed August 18, 2026 — *Ultrasound-Based Smart Mirror Body Composition Analysis System* — co-inventor
 - Open to entry-level R&D opportunities for 2027
 
 [Portfolio](https://dororok9061.github.io/) ·
@@ -40,6 +41,7 @@ The detailed pages use a common research-paper reading order:
 
 | Case study | Website | GitHub document |
 |---|---|---|
+| **ViScan Smart Mirror** | [Open CES & patent case study](https://dororok9061.github.io/projects/viscan/) | Private engineering repository; disclosure-safe website page |
 | **FMCW Radar Cardiac Timing** | [Open case study](https://dororok9061.github.io/projects/fmcw-radar/) | [RESEARCH_CASE_STUDY.md](https://github.com/Dororok9061/fmcw-radar-aoac-cardiac-analysis/blob/main/RESEARCH_CASE_STUDY.md) |
 | **PPG–HRV Cognitive Load** | [Open case study](https://dororok9061.github.io/projects/ppg-hrv/) | [RESEARCH_CASE_STUDY.md](https://github.com/Dororok9061/PPG-HRV-Cognitive-Load-CNN/blob/main/RESEARCH_CASE_STUDY.md) |
 | **FPGA Programmable Delay Logic** | [Open case study](https://dororok9061.github.io/projects/fpga-delay-logic/) | [RESEARCH_CASE_STUDY.md](https://github.com/Dororok9061/fpga-delay-logic-design-verification/blob/main/RESEARCH_CASE_STUDY.md) |
@@ -65,7 +67,7 @@ biomedical signal processing, automotive electronics, motor control and power
 electronics, electrical machines, defense systems engineering, and
 reliability/systems engineering.
 
-## ViScan · CES 2027
+## ViScan · CES 2027 · Patent
 
 ViScan is a smart-mirror platform that connects **Radar Presence → Face Session
 → AR Guide → Ultrasound → rPPG → Report** in a state-based system pipeline.
@@ -77,12 +79,18 @@ My work includes:
 - BGT60TR13C presence and distance information
 - camera–radar sensor-fusion logic and fail-safe gating
 - preparation for **CES 2027 booth operation and live demonstration**
-- preparation for a **CES Innovation Awards submission**, with public details to be added after disclosure
+- **CES 2027 Innovation Awards application submitted**
+- Korean patent application **10-2026-0154726**, filed **August 18, 2026**
+- filing title: **초음파 기반 스마트미러 체성분 분석 시스템**
+- role: **co-inventor**; jointly filed by Dankook University Cheonan Campus Industry-Academic Cooperation Foundation and Hansono Co., Ltd.
+
+> The filing is a patent application, not a granted patent or a final award of rights.
 
 ## Featured Projects
 
 | Project | Engineering result | Evidence and links |
 |---|---|---|
+| **ViScan Smart Mirror** | Camera–radar sensor fusion, vision AI guidance, CES 2027 submission, Korean patent filing | [Public case study](https://dororok9061.github.io/projects/viscan/) |
 | **FMCW Radar Cardiac Timing** | 600 s ECG·SCG·radar concurrent acquisition; 848 corresponding beats; radar-derived AO/AC candidate timing | [Case study](https://dororok9061.github.io/projects/fmcw-radar/) · [Repository](https://github.com/Dororok9061/fmcw-radar-aoac-cardiac-analysis) |
 | **FPGA Programmable Delay Logic** | P1: 20 checks PASS; P2: 26 architecture-equivalence checks PASS; P3: 3 file-driven scenarios PASS | [Case study](https://dororok9061.github.io/projects/fpga-delay-logic/) · [Repository](https://github.com/Dororok9061/fpga-delay-logic-design-verification) |
 | **PPG–HRV Cognitive Load** | Paper-reported average AUC 0.85 and F1-score 0.82; metrics kept separate from the repository archive | [Case study](https://dororok9061.github.io/projects/ppg-hrv/) · [Repository](https://github.com/Dororok9061/PPG-HRV-Cognitive-Load-CNN) |
@@ -110,7 +118,8 @@ Presentations**. They are not labeled as journal articles.
 
 Source files, rerun simulations, measured hardware results, generated figures,
 and proposed future work are shown as separate categories. A generated diagram
-is not used as evidence of an experiment, measurement, certification, or award.
+is not used as evidence of an experiment, measurement, certification, award,
+or granted patent.
 
 Portfolio registry and maintenance rules:
 [`portfolio/portfolio_registry.yaml`](portfolio/portfolio_registry.yaml) ·
